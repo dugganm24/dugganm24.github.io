@@ -31,7 +31,7 @@ const Home = () => {
                     </p>
                     <div>
                         <Link href="https://drive.google.com/file/d/1g5UN-p39nqaxyazKNnHQpB13dlbI0tXy/view?usp=sharing">
-                            <button className="px-10 py-3 w-full sm:w-fit rounded-full mr-4 bg-[#00FFC8] bg-opacity-80 hover:scale-105 transform transition-all duration-200">Resume</button>
+                            <button className="px-10 py-3 w-full sm:w-fit rounded-full mr-4 bg-[#00FFC8]/80 hover:scale-105 transform transition-all duration-200">Resume</button>
                         </Link>
                         <Link href="/contact">
                             <button className="px-10 py-3 w-full sm:w-fit rounded-full bg-transparent text-white border-4 border-[#00FFC8] mt-3 hover:scale-105 transform transition-all duration-200">Contact</button>

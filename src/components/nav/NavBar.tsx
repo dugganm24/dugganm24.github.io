@@ -29,7 +29,7 @@ const NavBar = () => {
     const closeMenu = () => setNavbarOpen(false); // Function to close mobile menu
 
     return (
-        <nav className="fixed top-0 left-0 right-0 z-50 bg-[#121212] bg-opacity-100 border-b border-[#33353F]">
+        <nav className="fixed top-0 left-0 right-0 z-50 bg-[#121212] border-b border-[#33353F]">
             <div className="flex container lg:py-4 flex-wrap items-center justify-between mx-auto px-4 py-2">
                 <Link href="/" onClick = {closeMenu}className="text-xl md:text-5xl text-white font-semibold">
                     <Image 
