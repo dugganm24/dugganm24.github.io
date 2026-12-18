@@ -30,9 +30,9 @@ const Home = () => {
                         As a skilled developer with full-stack, embedded, and AI development experience, I&#39;m passionate about making a meaningful impact through innovative software solutions. Explore my projects and experience to see how my skills can contribute to driving success and delivering value in collaborative team environments.
                     </p>
                     <div>
-                        <Link href="https://drive.google.com/file/d/1g5UN-p39nqaxyazKNnHQpB13dlbI0tXy/view?usp=sharing">
+                        <a href="/Duggan_Resume.pdf" target="_blank" rel="noopener noreferrer">
                             <button className="px-10 py-3 w-full sm:w-fit rounded-full mr-4 bg-[#00FFC8]/80 hover:scale-105 transform transition-all duration-200">Resume</button>
-                        </Link>
+                        </a>
                         <Link href="/contact">
                             <button className="px-10 py-3 w-full sm:w-fit rounded-full bg-transparent text-white border-4 border-[#00FFC8] mt-3 hover:scale-105 transform transition-all duration-200">Contact</button>
                         </Link>
